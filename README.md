@@ -10,6 +10,6 @@ Bursa Teknik Üniversitesi Bilgisayar Mühendisliği Bölümü **Algoritmalar ve
 
 ## Derleme ve Çalıştırma
 ```bash
-gcc main.c -o deney_simulasyonu
+gcc avp_proje26.c -o deney_simulasyonu
 ./deney_simulasyonu
 ```
